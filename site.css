@@ -32,6 +32,7 @@ h1, h2 { font-family: "Cinzel Decorative", Georgia, serif; line-height: 1.15; ma
 .tagline { margin: 6px 0 0; font-size: 1.25rem; font-style: italic; }
 .lead { margin: 20px auto 0; max-width: 30em; font-size: 1.15rem; }
 .soon { display: inline-block; margin: 24px 0 0; padding: 14px 24px; border-radius: 22px; border: 3px solid var(--gold-deep); background: var(--gold); color: var(--ink); font-weight: 600; box-shadow: 0 6px 0 #0006; }
+.needs { margin: 18px 0 0; font-size: .9em; opacity: .85; }
 
 .trial { max-width: 640px; margin: 0 auto 56px; padding: 28px 22px; background: var(--parchment); color: var(--ink); border: 5px solid var(--wood); border-radius: 26px; }
 .trial h2 { font-size: 1.3rem; text-align: center; }
