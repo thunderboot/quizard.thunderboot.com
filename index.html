@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quizard</title>
+  <meta name="description" content="A general knowledge quiz for wizards studying the human world. Eight subjects, 120 questions, two spells and eight ranks.">
+  <meta name="theme-color" content="#071A29">
+  <link rel="canonical" href="https://quizard.thunderboot.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Quizard">
+  <meta property="og:title" content="Quizard">
+  <meta property="og:description" content="A general knowledge quiz for wizards studying the human world.">
+  <meta property="og:url" content="https://quizard.thunderboot.com/">
+  <meta property="og:image" content="https://quizard.thunderboot.com/assets/share.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <main>
+    <div class="wrap hero">
+      <img class="wizard" src="/assets/wizard.webp" alt="A white-bearded wizard in a purple hat, holding a wooden staff" width="800" height="800">
+      <div>
+        <h1 class="logo">Quizard</h1>
+        <p class="tagline">The Wizard's Examination in Human Studies</p>
+        <p class="lead">Humans queue, own smartphones and insist on flying without brooms. How well do you know them? Take the examination, one subject at a time.</p>
+        <!-- When the app is live, replace with a link to https://play.google.com/store/apps/details?id=com.thunderboot.quizard -->
+        <p class="soon">Coming soon to Google Play</p>
+      </div>
+    </div>
+
+    <!-- Needs JavaScript: site.js shows it. -->
+    <div class="wrap">
+      <section class="trial" id="trial" aria-labelledby="trial-title" hidden>
+        <h2 id="trial-title">Entrance test</h2>
+        <p class="ask" id="ask"></p>
+        <div class="answers" id="answers"></div>
+        <p class="note" id="note" role="status"></p>
+        <button id="next" type="button" hidden>Next question</button>
+      </section>
+    </div>
+
+    <ul class="facts">
+      <li><h2>Eight subjects</h2><p>From Human History to The Heavens, with 15 questions in each. The Grand Examination mixes them all.</p></li>
+      <li><h2>Mind the hourglass</h2><p>Ten questions, 20 seconds each. Quick answers and streaks score more.</p></li>
+      <li><h2>Two spells</h2><p>One removes two wrong answers. The other stops time. You may cast each once per examination.</p></li>
+      <li><h2>Eight ranks</h2><p>Every examination earns wisdom, on the long road from Novice to Archmage.</p></li>
+    </ul>
+
+    <ul class="screens">
+      <li><img src="/assets/screens/1-home.webp" alt="The home screen with the wizard and the buttons Begin Examination and Grand Examination" width="540" height="960" loading="lazy"></li>
+      <li><img src="/assets/screens/2-subjects.webp" alt="The list of subjects" width="540" height="960" loading="lazy"></li>
+      <li><img src="/assets/screens/3-question.webp" alt="A question with four answers and two spells" width="540" height="960" loading="lazy"></li>
+      <li><img src="/assets/screens/4-answer.webp" alt="A correct answer with a short fact about it" width="540" height="960" loading="lazy"></li>
+      <li><img src="/assets/screens/5-result.webp" alt="The result of an examination" width="540" height="960" loading="lazy"></li>
+    </ul>
+  </main>
+
+  <footer>
+    <p><a href="/privacy/">Privacy policy</a> <a href="mailto:support@thunderboot.com">Support</a></p>
+    <p><a href="https://thunderboot.com/">Thunderboot</a></p>
+  </footer>
+  <script src="/site.js"></script>
+</body>
+</html>
